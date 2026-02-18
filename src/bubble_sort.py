@@ -2,6 +2,7 @@ import cv2
 import visualize_array as va
 
 win = "BubbleSorting Visualization"
+
 # Bubble Sort implementation with visualization
 def bubble_sort(arr):
     print ("Original array:", arr)
