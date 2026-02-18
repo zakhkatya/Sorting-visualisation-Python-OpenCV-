@@ -1,5 +1,5 @@
-import visualize_array as va
 import cv2
+import visualize_array as va
 
 win = "BubbleSorting Visualization"
 # Bubble Sort implementation with visualization
@@ -14,3 +14,4 @@ def bubble_sort(arr):
             va.visualize_array(arr, n, win, highlight1=j, highlight2=j+1)
     print ("Bubble sort completed.")
     print ("Sorted array:", arr)
+    cv2.destroyAllWindows()

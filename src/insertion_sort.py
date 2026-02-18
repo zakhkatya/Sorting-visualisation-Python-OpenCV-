@@ -1,5 +1,4 @@
 import cv2
-import numpy as np
 import visualize_array as va
 
 win = "InsertionSorting Visualization"
@@ -20,3 +19,4 @@ def insertion_sort(arr):
         va.visualize_array(arr, n, win, highlight1=j + 1)
     print ("Insertion sort completed.")
     print ("Sorted array:", arr)
+    cv2.destroyAllWindows()
